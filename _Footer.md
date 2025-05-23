@@ -1,1 +1,1 @@
-Contact: 675-82789809
+Claire 2025 FSG Crochets | Email: info@fsgcrochets.com
