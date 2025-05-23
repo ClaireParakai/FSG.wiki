@@ -1,1 +1,1 @@
-Claire 2025 FSG Crochets | Email: info@fsgcrochets.com
+Claire 2025 FSG Crochets | Email: parakaiclaire@gmail.com
