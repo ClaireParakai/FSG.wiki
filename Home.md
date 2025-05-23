@@ -18,20 +18,22 @@ FSG Crochets is a brand dedicated to crafting handmade crochet products with pas
 
 
 Our Crochet Collection
+![ca0551cdbebe066d13b99769e651d6aa](https://github.com/user-attachments/assets/fa0fa6ba-5318-44a9-94e2-22cc1a96d8d2)
 
-"C:\Users\Kokopo Business Coll\Desktop\Claire Parakai\IMG_20250328_030442_542.webp"
 Crochet Hat
 Handmade Crochet Hat
 K15.00
 Buy or Order
 
-"C:\Users\Kokopo Business Coll\Desktop\Claire Parakai\IMG_20250328_030551_717.webp"
+![ba610e793b2ace18bcbfc9590b34c6b1](https://github.com/user-attachments/assets/b475a373-52aa-48d5-b754-0cb966978388)
+
 Crochet Bag
 Handmade Crochet Bag
 K25.00
 Buy or Order
 
-"C:\Users\Kokopo Business Coll\Desktop\Claire Parakai\e11d5dce481207611c373e73a9a700b7.jpg"
+![e11d5dce481207611c373e73a9a700b7](https://github.com/user-attachments/assets/8d09d494-25b0-4951-8dae-37c327bf5d6b)
+
 Crochet Scarf
 Handmade Crochet Scarf
 K20.00
